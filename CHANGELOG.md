@@ -1,5 +1,24 @@
 # Changelog
 
+## [0.18.0](https://github.com/biocypher/biocypher/compare/biocypher-v0.17.0...biocypher-v0.18.0) (2026-12-01)
+
+
+### Features
+
+* add an script to build dynamically the catalog of tutorial when mkdocs start ([2b970fa](https://github.com/biocypher/biocypher/commit/2b970fa091aae43b73ef297decc8efade073b39e))
+
+
+### Bug Fixes
+
+* **core:** make summary() safe in online Neo4j and headless modes ([#612](https://github.com/biocypher/biocypher/issues/612)) ([6ead363](https://github.com/biocypher/biocypher/commit/6ead3639f83e9844432c8697a68c7f55ad5cd888)), closes [#607](https://github.com/biocypher/biocypher/issues/607) [#608](https://github.com/biocypher/biocypher/issues/608)
+* **core:** reuse the online driver across writes ([#609](https://github.com/biocypher/biocypher/issues/609)) ([55e5460](https://github.com/biocypher/biocypher/commit/55e5460b7509e63f3171ce49d08795fc5109a497)), closes [#606](https://github.com/biocypher/biocypher/issues/606)
+
+
+### Documentation
+
+* document head_ontology: null (headless mode) in config reference ([#610](https://github.com/biocypher/biocypher/issues/610)) ([3a75a85](https://github.com/biocypher/biocypher/commit/3a75a856d403e86f82812b456c8cf5c9842dca85))
+* update tutorial002 to match 0.17 ([#611](https://github.com/biocypher/biocypher/issues/611)) ([f449be5](https://github.com/biocypher/biocypher/commit/f449be5a8240c5753de9dd4290e0f80732240d6a))
+
 ## [0.17.0](https://github.com/biocypher/biocypher/compare/biocypher-v0.16.0...biocypher-v0.17.0) (2026-08-14)
 
 
